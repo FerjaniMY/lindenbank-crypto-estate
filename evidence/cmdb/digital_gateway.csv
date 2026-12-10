@@ -1,2 +1,0 @@
-asset_id,name,namespace,owner,hostname,classification,protection_years,integrity_impact,signature_role,operational_state,source_path,protected_data,declared_dependencies,vendor_dependency,refresh_window
-LB-CI-GW,Digital Banking Gateway,urn:lindenbank:demo:cmdb:v1,Digital Channels,gateway.lindenbank.example,2,2,high,,declared,services/digital_gateway.py,Customer payment requests and session metadata,LB-CI-IAM|LB-CI-PAY,Shared ingress and partner client compatibility,2027 Q1
