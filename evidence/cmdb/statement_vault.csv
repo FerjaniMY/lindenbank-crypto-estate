@@ -1,2 +1,0 @@
-asset_id,name,namespace,owner,hostname,classification,protection_years,integrity_impact,signature_role,operational_state,source_path,protected_data,declared_dependencies,vendor_dependency,refresh_window
-LB-CI-VAULT,Statement Vault,urn:lindenbank:demo:cmdb:v1,Records and Data,vault.lindenbank.example,4,10,high,,declared,services/statement_vault.py,Synthetic statements and encryption-key envelopes,,Restore compatibility and hardware-backed key wrapping,2027 Q3
