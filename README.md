@@ -6,7 +6,7 @@ Lindenbank is a fictional retail bank built to demonstrate QCipher's cryptograph
 
 1. Create a **Lindenbank Demo** project and register a repository asset named **Lindenbank Demo**.
 2. Open **Discovery → Scan GitHub repository**. Enter `FerjaniMY/lindenbank-crypto-estate`, select the asset, and scan `main`.
-3. Click **Save scan CBOM**. In the Inventory Guide, select **Source code → Use saved evidence**, then click **Add to assessment**. Wait for **Published**.
+3. Click **Save scan CBOM**, then **Start discovery**. Select the same asset in the Inventory Guide and choose **Source code → Continue → Use saved evidence → No tools yet / unsure → Add to assessment**. Wait for **Published**.
 4. Open **Findings**, **Review queue → Questions**, **Graph**, and **Plan**. To add the CMDB and Tenable-style records, follow the [walkthrough](docs/demo.md).
 
 ## Expected results

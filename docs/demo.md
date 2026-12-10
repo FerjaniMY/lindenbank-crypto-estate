@@ -11,7 +11,7 @@ The CMDB import uses the asset inventory family `cryptograph.inventory.v1`. The 
 
 ## Six service assets
 
-Use a fresh project for the six-asset rollout to keep the scan counts aligned with the expected-results table. Register one inventory asset per row with its listed owner. In **Discovery → Scan GitHub repository**, use the same repo URL with the branch below and select the matching asset. Save and publish each scan, then upload the corresponding asset files. Wait for each import to publish before submitting the next.
+Use a fresh project for the six-asset rollout to keep the scan counts aligned with the expected-results table. Register one inventory asset per row with its listed owner. In **Discovery → Scan GitHub repository**, use the same repo URL with the branch below and select the matching asset. Save and publish each scan, then upload the corresponding asset files. Wait for each import to publish before submitting the next. After the CBOM is published, return to the scan in Discovery and choose **Discard temporary scan** to free its slot. The Python scanner keeps at most three temporary runs per user. The saved CBOM and published assessment remain available.
 
 | Inventory asset | Owner | Git ref | Calls | CMDB CSV | Normalized TLS |
 | --- | --- | --- | ---: | --- | --- |
