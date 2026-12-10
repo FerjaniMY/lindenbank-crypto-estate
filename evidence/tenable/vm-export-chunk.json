@@ -1,0 +1,170 @@
+[
+  {
+    "finding_id": "LB-CI-GW-21643",
+    "asset": {
+      "uuid": "acc46030-0813-567c-9a33-5bf41eceda34",
+      "fqdn": "gateway.lindenbank.example",
+      "ipv4": "192.0.2.10"
+    },
+    "plugin": {
+      "id": 21643,
+      "name": "SSL Cipher Suites Supported"
+    },
+    "port": {
+      "port": 443,
+      "protocol": "TCP",
+      "service": "https"
+    },
+    "output": "SSL Version : TLSv12\n    ECDHE-ECDSA-AES256-GCM-SHA384  0xC0, 0x2C       ECDH           ECDSA    AES-GCM(256)           AEAD\nSSL Version : TLSv13\n    TLS_AES_256_GCM_SHA384  0x13, 0x02       -             -        AES-GCM(256)           AEAD",
+    "state": "OPEN",
+    "severity": "info",
+    "last_found": "2026-12-10T09:30:00Z"
+  },
+  {
+    "finding_id": "LB-CI-GW-10863",
+    "asset": {
+      "uuid": "acc46030-0813-567c-9a33-5bf41eceda34",
+      "fqdn": "gateway.lindenbank.example",
+      "ipv4": "192.0.2.10"
+    },
+    "plugin": {
+      "id": 10863,
+      "name": "SSL Certificate Information"
+    },
+    "port": {
+      "port": 443,
+      "protocol": "TCP",
+      "service": "https"
+    },
+    "output": "Signature Algorithm: ecdsa-with-SHA256\nPublic Key Info:\nAlgorithm: EC\nKey Length: 256 bits",
+    "state": "OPEN",
+    "severity": "info",
+    "last_found": "2026-12-10T09:30:00Z"
+  },
+  {
+    "finding_id": "LB-CI-PAY-21643",
+    "asset": {
+      "uuid": "0c1accac-a9b8-5b8e-9d02-d7dc3cd5769c",
+      "fqdn": "payments.lindenbank.example",
+      "ipv4": "192.0.2.11"
+    },
+    "plugin": {
+      "id": 21643,
+      "name": "SSL Cipher Suites Supported"
+    },
+    "port": {
+      "port": 8443,
+      "protocol": "TCP",
+      "service": "https"
+    },
+    "output": "SSL Version : TLSv12\n    RSA-AES128-GCM-SHA256  0x00, 0x9C       RSA           RSA      AES-GCM(128)           AEAD\nSSL Version : TLSv12\n    ECDHE-RSA-AES128-GCM-SHA256  0xC0, 0x2F       ECDH           RSA      AES-GCM(128)           AEAD",
+    "state": "OPEN",
+    "severity": "info",
+    "last_found": "2026-12-10T09:30:00Z"
+  },
+  {
+    "finding_id": "LB-CI-PAY-10863",
+    "asset": {
+      "uuid": "0c1accac-a9b8-5b8e-9d02-d7dc3cd5769c",
+      "fqdn": "payments.lindenbank.example",
+      "ipv4": "192.0.2.11"
+    },
+    "plugin": {
+      "id": 10863,
+      "name": "SSL Certificate Information"
+    },
+    "port": {
+      "port": 8443,
+      "protocol": "TCP",
+      "service": "https"
+    },
+    "output": "Signature Algorithm: SHA-384 With RSA Encryption\nPublic Key Info:\nAlgorithm: RSA\nKey Length: 3072 bits",
+    "state": "OPEN",
+    "severity": "info",
+    "last_found": "2026-12-10T09:30:00Z"
+  },
+  {
+    "finding_id": "LB-CI-IAM-21643",
+    "asset": {
+      "uuid": "69759347-bbea-520f-bf1d-85fdb34d8868",
+      "fqdn": "identity.lindenbank.example",
+      "ipv4": "192.0.2.12"
+    },
+    "plugin": {
+      "id": 21643,
+      "name": "SSL Cipher Suites Supported"
+    },
+    "port": {
+      "port": 443,
+      "protocol": "TCP",
+      "service": "https"
+    },
+    "output": "SSL Version : TLSv12\n    ECDHE-RSA-AES128-GCM-SHA256  0xC0, 0x2F       ECDH           RSA      AES-GCM(128)           AEAD\nSSL Version : TLSv13\n    TLS_AES_256_GCM_SHA384  0x13, 0x02       -             -        AES-GCM(256)           AEAD",
+    "state": "OPEN",
+    "severity": "info",
+    "last_found": "2026-12-10T09:30:00Z"
+  },
+  {
+    "finding_id": "LB-CI-IAM-10863",
+    "asset": {
+      "uuid": "69759347-bbea-520f-bf1d-85fdb34d8868",
+      "fqdn": "identity.lindenbank.example",
+      "ipv4": "192.0.2.12"
+    },
+    "plugin": {
+      "id": 10863,
+      "name": "SSL Certificate Information"
+    },
+    "port": {
+      "port": 443,
+      "protocol": "TCP",
+      "service": "https"
+    },
+    "output": "Signature Algorithm: SHA-256 With RSA Encryption\nPublic Key Info:\nAlgorithm: RSA\nKey Length: 2048 bits",
+    "state": "OPEN",
+    "severity": "info",
+    "last_found": "2026-12-10T09:30:00Z"
+  },
+  {
+    "finding_id": "LB-CI-CARD-21643",
+    "asset": {
+      "uuid": "eb5b7404-777e-5afb-b638-645df8b54303",
+      "fqdn": "card-adapter.lindenbank.example",
+      "ipv4": "192.0.2.14"
+    },
+    "plugin": {
+      "id": 21643,
+      "name": "SSL Cipher Suites Supported"
+    },
+    "port": {
+      "port": 9443,
+      "protocol": "TCP",
+      "service": "https"
+    },
+    "output": "SSL Version : TLSv12\n    RSA-AES128-GCM-SHA256  0x00, 0x9C       RSA           RSA      AES-GCM(128)           AEAD\nSSL Version : TLSv12\n    ECDHE-RSA-AES128-GCM-SHA256  0xC0, 0x2F       ECDH           RSA      AES-GCM(128)           AEAD",
+    "state": "OPEN",
+    "severity": "info",
+    "last_found": "2026-12-10T09:30:00Z"
+  },
+  {
+    "finding_id": "LB-CI-CARD-10863",
+    "asset": {
+      "uuid": "eb5b7404-777e-5afb-b638-645df8b54303",
+      "fqdn": "card-adapter.lindenbank.example",
+      "ipv4": "192.0.2.14"
+    },
+    "plugin": {
+      "id": 10863,
+      "name": "SSL Certificate Information"
+    },
+    "port": {
+      "port": 9443,
+      "protocol": "TCP",
+      "service": "https"
+    },
+    "output": "Signature Algorithm: SHA-256 With RSA Encryption\nPublic Key Info:\nAlgorithm: RSA\nKey Length: 2048 bits",
+    "state": "OPEN",
+    "severity": "info",
+    "last_found": "2026-12-10T09:30:00Z"
+  }
+]

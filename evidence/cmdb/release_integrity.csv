@@ -1,0 +1,2 @@
+asset_id,name,namespace,owner,hostname,classification,protection_years,integrity_impact,signature_role,operational_state,source_path,protected_data,declared_dependencies,vendor_dependency,refresh_window
+LB-CI-REL,Release Integrity,urn:lindenbank:demo:cmdb:v1,Platform Security,releases.lindenbank.example,0,0,critical,code_signing,declared,services/release_integrity.py,Public binary artifacts and release attestations,,CI trust store and external signature verifiers,2027 Q1

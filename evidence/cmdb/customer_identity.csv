@@ -1,0 +1,2 @@
+asset_id,name,namespace,owner,hostname,classification,protection_years,integrity_impact,signature_role,operational_state,source_path,protected_data,declared_dependencies,vendor_dependency,refresh_window
+LB-CI-IAM,Customer Identity,urn:lindenbank:demo:cmdb:v1,Identity Engineering,identity.lindenbank.example,3,2,critical,,declared,services/customer_identity.py,Customer identifiers and federation metadata,,Federation clients and token consumers,2027 Q2

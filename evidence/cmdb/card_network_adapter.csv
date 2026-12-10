@@ -1,0 +1,2 @@
+asset_id,name,namespace,owner,hostname,classification,protection_years,integrity_impact,signature_role,operational_state,source_path,protected_data,declared_dependencies,vendor_dependency,refresh_window
+LB-CI-CARD,Card Network Adapter,urn:lindenbank:demo:cmdb:v1,Card Platforms,card-adapter.lindenbank.example,4,5,high,,declared,services/card_network_adapter.py,Settlement messages and processor acknowledgments,LB-CI-PAY,Third-party processor upgrade and interoperability window,2027 Q4
